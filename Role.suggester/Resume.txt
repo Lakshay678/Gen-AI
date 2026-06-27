@@ -1,0 +1,90 @@
+===============================================================================
+LAKSHAY
+AI Engineer | Machine Learning Specialist
+===============================================================================
+Contact: +91 8930941065 | Email: lakshay@email.com | LinkedIn: linkedin.com/in/lakshay-ai
+GitHub: github.com/lakshay-dev | Portfolio: lakshay.ai
+
+-------------------------------------------------------------------------------
+PROFESSIONAL SUMMARY
+-------------------------------------------------------------------------------
+Innovative and results-driven Artificial Intelligence Engineer with 3 years of 
+hands-on experience designing, training, and deploying production-grade machine 
+learning models, deep learning architectures, and Natural Language Processing (NLP) 
+systems. Proven track record of optimizing AI pipelines for scalability and 
+integrating Large Language Models (LLMs) to solve complex business problems. 
+Averse at bridge-building between engineering and product strategy, possessing 
+a powerful combination of advanced technical acumen and strong collaborative communication.
+
+-------------------------------------------------------------------------------
+TECHNICAL SKILLS
+-------------------------------------------------------------------------------
+* Core AI/ML:      Deep Learning, Neural Networks (CNN, RNN, Transformers), 
+                    Natural Language Processing (NLP), Computer Vision, 
+                    Reinforcement Learning, Predictive Modeling
+* Programming:     Python, R, C++, SQL, Bash
+* Frameworks:      PyTorch, TensorFlow, Keras, Scikit-Learn, Hugging Face Transformers
+* Data & MLOps:    MLflow, Docker, Kubernetes, Apache Spark, Pandas, NumPy, OpenCV
+* Cloud & Infra:   AWS (SageMaker, EC2, S3), Google Cloud Platform (GCP), Git
+* LLM Engineering: LangChain, LlamaIndex, Vector Databases (Pinecone, Milvus), 
+                    Prompt Engineering, Fine-tuning (LoRA, QLoRA)
+
+-------------------------------------------------------------------------------
+PROFESSIONAL EXPERIENCE
+-------------------------------------------------------------------------------
+Senior AI Engineer | Nexus Tech Solutions, New Delhi
+June 2024 – Present
+* Engineered and deployed an enterprise-level Retrieval-Augmented Generation (RAG) 
+  system using LangChain and Pinecone, reducing customer support response latency by 45%.
+* Fine-tuned open-source LLMs (Llama-3, Mistral) using QLoRA for domain-specific 
+  financial compliance tasks, achieving a 92% accuracy rate on proprietary text.
+* Mentored 3 junior developers on MLOps best practices, establishing robust continuous 
+  integration and deployment (CI/CD) pipelines for ML models via MLflow and Docker.
+* Collaborated cross-functionally with Product and Business Development teams to 
+  translate ambiguous product requirements into technical AI roadmaps.
+
+AI Engineer | Cognitive Systems Corp, Bangalore
+July 2023 – June 2024
+* Developed and optimized a multi-class Computer Vision model for real-time defect 
+  detection in manufacturing pipelines, boosting production quality verification by 30%.
+* Scaled model training infrastructure on AWS SageMaker, optimizing distributed training 
+  loops to cut cloud computing overhead costs by 22%.
+* Spearheaded an Agile transition for the data science division, facilitating weekly 
+  sprints and bridging communication gaps between engineering and senior stakeholders.
+
+-------------------------------------------------------------------------------
+NON-TECHNICAL & POWER SKILLS
+-------------------------------------------------------------------------------
+* Cross-Functional Collaboration: Proven ability to align engineering objectives with 
+  broader corporate and non-technical business strategy.
+* Technical Writing & Presentation: Experienced in translating complex statistical 
+  and mathematical architectures into clear, actionable executive summaries.
+* Agile/Scrum Methodology: Highly adept at leading sprint planning, stand-ups, 
+  and prioritizing backlogs in high-velocity startup environments.
+* Analytical Problem Solving: Structured approach to diagnosing systemic pipeline 
+  bottlenecks and managing technical debt effectively.
+
+-------------------------------------------------------------------------------
+PROJECTS
+-------------------------------------------------------------------------------
+Autonomous Inventory Tracker (Computer Vision)
+* Created an edge-computing solution utilizing YOLOv8 and OpenCV to automate retail 
+  shelf monitoring. Implemented real-time anomaly alerts for restocking workflows.
+
+Semantic Code Search Engine (NLP/LLM)
+* Built a semantic code-search assistant using sentence-transformers and Milvus. 
+  Indexed over 50,000 internal repositories to improve developer onboarding speeds.
+
+-------------------------------------------------------------------------------
+EDUCATION
+-------------------------------------------------------------------------------
+Bachelor of Technology (B.Tech.) in Computer Science & Engineering
+Specialization in Artificial Intelligence & Machine Learning
+Graduated: May 2023
+
+-------------------------------------------------------------------------------
+CERTIFICATIONS
+-------------------------------------------------------------------------------
+* AWS Certified Machine Learning – Specialty
+* DeepLearning.AI TensorFlow Developer Specialization
+===============================================================================
